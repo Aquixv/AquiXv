@@ -26,10 +26,14 @@ A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS.
 ---
 
 ### 🚀 Featured Work
-* **PopCart Remastered** — Full-stack TypeScript & GraphQL commerce platform [![View Here](https://img.shields.io/badge/View_Here-2f81f7?style=flat-square)](https://popcart-remastered.vercel.app)
-* **Clipper Extension** — Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Aquixv/Clipper)
-* **Video Extraction setup** — A list of backend server code, frontend, and a browser extension for seamless video extraction and download [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Aquixv/Video-downloader)
-* **Real Estate App** — Next.js, Prisma & Neon PostgreSQL app [![View Here](https://img.shields.io/badge/View_Here-2f81f7?style=flat-square)](https://wehouse-iota.vercel.app)
+
+| Project | Description | Link |
+| :--- | :--- | :---: |
+| **PopCart Remastered** | Full-stack TypeScript & GraphQL commerce platform | [![View Here](https://img.shields.io/badge/View_Here-2f81f7?style=flat-square)](https://popcart-remastered.vercel.app) |
+| **Clipper Extension** | Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Aquixv/Clipper) |
+| **Video Extraction setup** | A list of backend server code, frontend, and a browser extension for seamless video extraction and download | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Aquixv/Video-downloader) |
+| **WeHouse** | Next.js, Prisma & Neon PostgreSQL app | [![View Here](https://img.shields.io/badge/View_Here-2f81f7?style=flat-square)](https://wehouse-iota.vercel.app) |
+
 
 
 **📦 Open Source: `use-multi-select`**
