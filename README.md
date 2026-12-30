@@ -27,20 +27,49 @@ A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS.
 
 ### 🚀 Featured Work
 
-| Project | Description | Link |
-| :--- | :--- | :---: |
-| **PopCart Remastered** | Full-stack TypeScript & GraphQL commerce platform | [![View Here](https://img.shields.io/badge/View_Here-2f81f7?style=flat-square)](https://popcart-remastered.vercel.app) |
-| **Clipper Extension** | Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Aquixv/Clipper) |
-| **Video Extraction setup** | A list of backend server code, frontend, and a browser extension for seamless video extraction and download | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/Aquixv/Video-downloader) |
-| **WeHouse** | Next.js, Prisma & Neon PostgreSQL app | [![View Here](https://img.shields.io/badge/View_Here-2f81f7?style=flat-square)](https://wehouse-iota.vercel.app) |
+<table>
+  <tr>
+    <td>
+      <strong>PopCart Remastered</strong><br />
+      Full-stack TypeScript &amp; GraphQL commerce platform<br /><br />
+      <a href="https://popcart-remastered.vercel.app">
+        <img src="https://img.shields.io/badge/Live-2f81f7?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live" />
+      </a>
+    </td>
+    <td>
+      <strong>Clipper Extension</strong><br />
+      Twitch VOD/live clipping &amp; YouTube/TikTok recording extension<br /><br />
+      <a href="https://github.com/Aquixv/Clipper">
+        <img src="https://img.shields.io/badge/Repo-181717?style=flat-square&amp;logo=github" alt="Repo" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Video Extraction Setup</strong><br />
+      Backend, frontend &amp; browser extension for video downloads<br /><br />
+      <a href="https://github.com/Aquixv/Video-downloader">
+        <img src="https://img.shields.io/badge/Repo-181717?style=flat-square&amp;logo=github" alt="Repo" />
+      </a>
+    </td>
+    <td>
+      <strong>WeHouse</strong><br />
+      Next.js, Prisma &amp; Neon PostgreSQL app<br /><br />
+      <a href="https://wehouse-iota.vercel.app">
+        <img src="https://img.shields.io/badge/Live-2f81f7?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Live" />
+      </a>
+    </td>
+  </tr>
+</table>
 
+<br>
 
-
-**📦 Open Source: `use-multi-select`**
+**📦 Open Source: `use-multi-select`**<br>
 *A lightweight, type-safe React hook for handling complex multi-select logic.*
 
 [![NPM Version](https://img.shields.io/npm/v/use-multi-select-hook?style=for-the-badge&logo=npm&color=CB3837)](https://www.npmjs.com/package/use-multi-select-hook)
 [![NPM Downloads](https://img.shields.io/npm/dt/use-multi-select-hook?style=for-the-badge&color=28a745)](https://www.npmjs.com/package/use-multi-select-hook)
+
 
 ---
 
