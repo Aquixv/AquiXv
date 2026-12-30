@@ -28,10 +28,10 @@ A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS15.
 ### 🚀 Featured Work
 
 ### 🚀 Featured Work
-* **PopCart Remastered** — Full-stack TypeScript & GraphQL commerce platform ([live demo](https://popcart-remastered.vercel.app))[cite: 1, 2]
-* **Clipper Extension** — Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording[cite: 2]
-* **IST School Portal** — Institutional portal with RBAC for student & faculty workflows[cite: 2]
-* **Real Estate App** — Next.js 15, Prisma & Neon PostgreSQL app *(in active polish)*[cite: 1, 2]
+* **PopCart Remastered** — Full-stack TypeScript & GraphQL commerce platform ([View Here](https://popcart-remastered.vercel.app))
+* **Clipper Extension** — Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording ([Repo](https://github.com/Aquixv/Clipper)]
+* **Video Extraction setup** — A list of backend server code, frontend, and a browser extension for seamless video extraction and download ([Repo](https://github.com/Aquixv/Video-downloader)]
+* **Real Estate App** — Next.js 15, Prisma & Neon PostgreSQL app ([View Here](https://wehouse-iota.vercel.app)]
 
 
 **📦 Open Source: `use-multi-select`**
