@@ -2,8 +2,6 @@
 
 A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS15.
 
-**Goal:** Building scalable, optimized, and very efficient web applications.
-
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aquiixv)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oa.alamu.dev@gmail.com)
 
@@ -29,8 +27,12 @@ A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS15.
 
 ### 🚀 Featured Work
 
-**🛍️ PopCart E-commerce Startup**
-Check out my live demo at: https://popcart-remastered.vercel.app
+### 🚀 Featured Work
+* **PopCart Remastered** — Full-stack TypeScript & GraphQL commerce platform ([live demo](https://popcart-remastered.vercel.app))[cite: 1, 2]
+* **Clipper Extension** — Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording[cite: 2]
+* **IST School Portal** — Institutional portal with RBAC for student & faculty workflows[cite: 2]
+* **Real Estate App** — Next.js 15, Prisma & Neon PostgreSQL app *(in active polish)*[cite: 1, 2]
+
 
 **📦 Open Source: `use-multi-select`**
 *A lightweight, type-safe React hook for handling complex multi-select logic.*
