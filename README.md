@@ -1,6 +1,6 @@
 # Hi, I'm AquiXv 👋
 
-A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS15.
+A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS.
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aquiixv)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oa.alamu.dev@gmail.com)
@@ -16,7 +16,7 @@ A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS15.
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Express](https://img.shields.io/badge/express-%23007ACC.svg?style=for-the-badge&logo=express&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js%2015-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-%23E10098.svg?style=for-the-badge&logo=graphql&logoColor=white)
@@ -28,10 +28,10 @@ A Full-Stack Web Developer working with MERN, TypeScript, GraphQL, and NextJS15.
 ### 🚀 Featured Work
 
 ### 🚀 Featured Work
-* **PopCart Remastered** — Full-stack TypeScript & GraphQL commerce platform ([View Here](https://popcart-remastered.vercel.app))
-* **Clipper Extension** — Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording ([Repo](https://github.com/Aquixv/Clipper)]
-* **Video Extraction setup** — A list of backend server code, frontend, and a browser extension for seamless video extraction and download ([Repo](https://github.com/Aquixv/Video-downloader)]
-* **Real Estate App** — Next.js 15, Prisma & Neon PostgreSQL app ([View Here](https://wehouse-iota.vercel.app)]
+* **PopCart Remastered** — Full-stack TypeScript & GraphQL commerce platform [View Here](https://popcart-remastered.vercel.app)
+* **Clipper Extension** — Browser extension for Twitch VOD/live clipping and YouTube/TikTok stream recording [Repo](https://github.com/Aquixv/Clipper)
+* **Video Extraction setup** — A list of backend server code, frontend, and a browser extension for seamless video extraction and download [Repo](https://github.com/Aquixv/Video-downloader)
+* **Real Estate App** — Next.js, Prisma & Neon PostgreSQL app [View Here](https://wehouse-iota.vercel.app)
 
 
 **📦 Open Source: `use-multi-select`**
